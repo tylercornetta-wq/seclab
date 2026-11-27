@@ -1,0 +1,5 @@
+.env
+*.env
+elastic-start-local/.env
+*.key
+*.pem
